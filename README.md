@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://custom-icon-badges.demolab.com/github/stars/carbonx-labs/carbonx?color=00D4AA&style=for-the-badge&logo=star&logoColor=white&labelColor=1a1a1a" alt="GitHub stars"/>
-  <img src="https://img.shields.io/badge/License-MIT-00D4AA.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1a1a" alt="License"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-00D4AA.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1a1a" alt="License"/></a>
   <img src="https://img.shields.io/badge/Next.js-14+-000000?style=for-the-badge&logo=next.js&logoColor=white&labelColor=00D4AA" alt="Next.js"/>
   <img src="https://img.shields.io/badge/Blockchain-Ethereum%20%7C%20Polygon-8247E5?style=for-the-badge&logo=ethereum&logoColor=white&labelColor=1a1a1a" alt="Blockchain"/>
   <img src="https://img.shields.io/badge/AI%2FML-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=1a1a1a" alt="AI/ML"/>
